@@ -103,30 +103,19 @@ Say "Hey Vega". It answers aloud, then opens live cameras, aircraft maps, earthq
 
 <img src="https://streak-stats.demolab.com?user=niveditmohan&theme=transparent&hide_border=false&border=1b2340&background=070a14&ring=38bdf8&fire=3b5bff&currStreakLabel=c9d2ee&sideLabels=8e98b8&currStreakNum=eef2ff&sideNums=eef2ff&dates=8e98b8" alt="streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=niveditmohan&bg_color=070a14&color=38bdf8&line=3b5bff&point=eef2ff&area=true&area_color=3b5bff&hide_border=true&title_color=38bdf8" alt="activity graph" width="100%"/>
 
 </div>
 
 <br/>
 
-## `// 04 · CONTRIBUTION SNAKE`
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/niveditmohan/niveditmohan/output/github-snake-dark.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/niveditmohan/niveditmohan/output/github-snake.svg" width="100%" />
-</picture>
-</div>
-
-<br/>
-
-## `// 05 · OPEN CHANNEL`
+## `// 04 · OPEN CHANNEL`
 
 <div align="center">
 
-<a href="mailto:hello@example.com"><img src="https://img.shields.io/badge/EMAIL-eef2ff?style=for-the-badge&logo=gmail&logoColor=070a14" alt="email"/></a>
+<a href="mailto:niveditmohan@gmail.com"><img src="https://img.shields.io/badge/EMAIL-eef2ff?style=for-the-badge&logo=gmail&logoColor=070a14" alt="email"/></a>
 <a href="https://github.com/niveditmohan"><img src="https://img.shields.io/badge/GITHUB-0b1020?style=for-the-badge&logo=github&logoColor=white" alt="github"/></a>
-<a href="https://lexora-t.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-38bdf8?style=for-the-badge&logo=safari&logoColor=070a14" alt="portfolio"/></a>
+<a href="https://niveditmohan.vercel.app//"><img src="https://img.shields.io/badge/PORTFOLIO-38bdf8?style=for-the-badge&logo=safari&logoColor=070a14" alt="portfolio"/></a>
 
 <br/><br/>
 
