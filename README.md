@@ -12,9 +12,9 @@
 
 <br/>
 
-<a href="https://lexora-t.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-ONLINE-38bdf8?style=for-the-badge&labelColor=070a14" alt="portfolio"/></a>
+<a href="https://niveditmohan.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-ONLINE-38bdf8?style=for-the-badge&labelColor=070a14" alt="portfolio"/></a>
 <a href="https://github.com/niveditmohan/nova-browser"><img src="https://img.shields.io/badge/NOVA-BROWSER-3b5bff?style=for-the-badge&labelColor=070a14" alt="nova"/></a>
-<a href="mailto:hello@example.com"><img src="https://img.shields.io/badge/CONTACT-OPEN-4ade80?style=for-the-badge&labelColor=070a14" alt="contact"/></a>
+<a href="mailto:niveditmohan@gmail.com"><img src="https://img.shields.io/badge/CONTACT-OPEN-4ade80?style=for-the-badge&labelColor=070a14" alt="contact"/></a>
 <img src="https://komarev.com/ghpvc/?username=niveditmohan&label=VISITORS&style=for-the-badge&color=0b1020&labelColor=070a14" alt="visitors"/>
 
 </div>
@@ -74,11 +74,6 @@ Say "Hey Vega". It answers aloud, then opens live cameras, aircraft maps, earthq
 </tr>
 </table>
 
-<div align="center">
-<a href="https://github.com/niveditmohan/nova-browser">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=niveditmohan&repo=nova-browser&theme=transparent&title_color=38bdf8&text_color=c9d2ee&icon_color=3b5bff&border_color=1b2340&bg_color=070a14" alt="nova-browser repo card"/>
-</a>
-</div>
 
 <br/>
 
