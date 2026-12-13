@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center">
+  <img src="YOUR_GIF_URL_HERE" alt="Your GIF" width="500">
+</p>
 
-<!--
-**niveditmohan/niveditmohan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+                              niveditmohan@github
+                              -------------------------
+                              OS:          Windows
+                              Currently:   High school student
+                              Location:    India
 
-Here are some ideas to get you started:
+                              Languages:
+                                [Language], [Language], [Language]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+                              Interests:
+                                [Interest], [Interest], [Interest]
+
+                              Projects:
+                                Nova — Minimal browser
+                                V.E.G.A — Personal ai assistant
+
+                              Contact:
+                                GitHub:  github.com/niveditmohan
+                                Email:   niveditmohan@gmail.com
+                                Instagram: instagram.com/niveditmohan/
+                                X: x.com/niveditmohan
+```
