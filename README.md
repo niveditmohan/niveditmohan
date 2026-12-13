@@ -94,22 +94,8 @@ Say "Hey Vega". It answers aloud, then opens live cameras, aircraft maps, earthq
 
 <br/>
 
-## `// 03 · TELEMETRY`
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=niveditmohan&show_icons=true&hide_border=false&theme=transparent&title_color=38bdf8&text_color=c9d2ee&icon_color=3b5bff&border_color=1b2340&bg_color=070a14&ring_color=38bdf8" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niveditmohan&layout=compact&theme=transparent&title_color=38bdf8&text_color=c9d2ee&border_color=1b2340&bg_color=070a14" alt="top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=niveditmohan&theme=transparent&hide_border=false&border=1b2340&background=070a14&ring=38bdf8&fire=3b5bff&currStreakLabel=c9d2ee&sideLabels=8e98b8&currStreakNum=eef2ff&sideNums=eef2ff&dates=8e98b8" alt="streak"/>
-
-
-</div>
-
-<br/>
-
-
-## `// 04 · OPEN CHANNEL`
+## `// 03 · OPEN CHANNEL`
 
 <div align="center">
 
