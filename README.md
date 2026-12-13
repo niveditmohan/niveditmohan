@@ -25,7 +25,7 @@
 
 <br/>
 
-## `// 01 · DEPLOYED SYSTEMS`
+## `// 01 · TOP DEPLOYED SYSTEMS`
 
 <table>
 <tr>
@@ -40,12 +40,12 @@ Type, speak or point your camera. All major Indian regional languages, free, no 
 ![API](https://img.shields.io/badge/MyMemory_API-0b1020?style=flat-square)
 ![Speech](https://img.shields.io/badge/Web_Speech-38bdf8?style=flat-square&logoColor=black)
 
-**[▶ Live demo](https://lexora-t.netlify.app/)**
+**[▶ Live Demo](https://lexora-translate-anything.vercel.app/)**
 
 </td>
 <td width="33%" valign="top">
 
-### 🪐 Nova
+### 🖥️ Nova
 **A minimal, privacy-first desktop browser.**
 
 One floating glass dock. Blocks 80,000+ tracker domains, upgrades to HTTPS, and re-themes live.
@@ -59,7 +59,7 @@ One floating glass dock. Blocks 80,000+ tracker domains, upgrades to HTTPS, and 
 </td>
 <td width="33%" valign="top">
 
-### 🎙️ V.E.G.A.
+### 🤖 V.E.G.A.
 **A voice-first AI command center.**
 
 Say "Hey Vega". It answers aloud, then opens live cameras, aircraft maps, earthquakes and pictures in one panel.
@@ -68,7 +68,7 @@ Say "Hey Vega". It answers aloud, then opens live cameras, aircraft maps, earthq
 ![Speech](https://img.shields.io/badge/Web_Speech_API-38bdf8?style=flat-square)
 ![LLM](https://img.shields.io/badge/Gemini_·_Groq_·_Claude-3b5bff?style=flat-square)
 
-**[◌ Case study: soon]()**
+**[⌥ Source on GitHub](https://github.com/niveditmohan/vega)**
 
 </td>
 </tr>
