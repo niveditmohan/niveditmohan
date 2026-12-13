@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/originals/51/9e/77/519e779362616ecd777613ee6ee5bad4.gif" alt="Your GIF" width="500">
+  <img src="" alt="Your GIF" width="500">
 </p>
 
                               niveditmohan@github
