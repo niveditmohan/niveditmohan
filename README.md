@@ -4,7 +4,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:070a14,45:3b5bff,100:38bdf8&text=NIVEDIT%20MOHAN&fontColor=eef2ff&fontSize=58&fontAlignY=40&desc=//%20systems%20online&descSize=18&descAlignY=64&animation=fadeIn" alt="Nivedit Mohan banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:070a14,45:3b5bff,100:38bdf8&text=NIVEDIT%20MOHAN&fontColor=a0a0a0&fontSize=58&fontAlignY=40&desc=//%20systems%20online&descSize=18&descAlignY=64&animation=fadeIn" alt="Nivedit Mohan banner" width="100%"/>
+
+</div>
 
 <a href="https://github.com/niveditmohan">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=48&lines=Building+things+people+actually+use;Translator+%C2%B7+Browser+%C2%B7+Voice+AI;Privacy+first.+Interface+obsessed.;Say+%22Hey+Vega%22..." alt="typing intro" />
@@ -12,10 +14,6 @@
 
 <br/>
 
-<a href="https://niveditmohan.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-ONLINE-38bdf8?style=for-the-badge&labelColor=070a14" alt="portfolio"/></a>
-<a href="https://github.com/niveditmohan/nova-browser"><img src="https://img.shields.io/badge/NOVA-BROWSER-3b5bff?style=for-the-badge&labelColor=070a14" alt="nova"/></a>
-<a href="mailto:niveditmohan@gmail.com"><img src="https://img.shields.io/badge/CONTACT-OPEN-4ade80?style=for-the-badge&labelColor=070a14" alt="contact"/></a>
-<img src="https://komarev.com/ghpvc/?username=niveditmohan&label=VISITORS&style=for-the-badge&color=0b1020&labelColor=070a14" alt="visitors"/>
 
 </div>
 
