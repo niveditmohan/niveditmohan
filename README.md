@@ -99,6 +99,6 @@ Say "Hey Vega". It answers aloud, then opens live cameras, aircraft maps, earthq
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:38bdf8,55:3b5bff,100:070a14" alt="footer" width="100%"/>
 
-<sub>`// designed & built by Nivedit Mohan · end of transmission`</sub>
+<sub>`// designed & built by Nivedit Mohan`</sub>
 
 </div>
