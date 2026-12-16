@@ -4,8 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:070a14,45:3b5bff,100:38bdf8&text=NIVEDIT%20MOHAN&fontColor=a0a0a0&fontSize=58&fontAlignY=40&desc=//%20systems%20online&descSize=18&descAlignY=64&animation=fadeIn" alt="Nivedit Mohan banner" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:070a14,45:3b5bff,100:38bdf8&text=NIVEDIT%20MOHAN&fontColor=eef2ff&fontSize=58&fontAlignY=40&desc=//%20systems%20online&descSize=18&descAlignY=64&animation=fadeIn" alt="Nivedit Mohan banner" width="100%"/>
 </div>
 
 <a href="https://github.com/niveditmohan">
