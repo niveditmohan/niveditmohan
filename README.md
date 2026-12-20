@@ -28,6 +28,20 @@
 <tr>
 <td width="33%" valign="top">
 
+### 🖥️ Nova
+**A premium, minimal, privacy-first desktop browser.**
+
+One floating glass dock. Blocks 80,000+ tracker domains, upgrades to HTTPS, and re-themes live.
+
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS_Variables-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**[⌥ Source on GitHub](https://github.com/niveditmohan/nova-browser)**
+
+</td>
+<td width="33%" valign="top">
+
 ### 🌐 Lexora
 **Translate anything, instantly.**
 
@@ -38,20 +52,6 @@ Type, speak or point your camera. All major Indian regional languages, free, no 
 ![Speech](https://img.shields.io/badge/Web_Speech-38bdf8?style=flat-square&logoColor=black)
 
 **[▶ Live Demo](https://lexora-translate-anything.vercel.app/)**
-
-</td>
-<td width="33%" valign="top">
-
-### 🖥️ Nova
-**A minimal, privacy-first desktop browser.**
-
-One floating glass dock. Blocks 80,000+ tracker domains, upgrades to HTTPS, and re-themes live.
-
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS_Variables-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**[⌥ Source on GitHub](https://github.com/niveditmohan/nova-browser)**
 
 </td>
 <td width="33%" valign="top">
