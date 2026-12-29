@@ -65,7 +65,7 @@ Say "Hey Vega". It answers aloud, then opens live cameras, aircraft maps, earthq
 ![Speech](https://img.shields.io/badge/Web_Speech_API-38bdf8?style=flat-square)
 ![LLM](https://img.shields.io/badge/Gemini_·_Groq_·_Claude-3b5bff?style=flat-square)
 
-**[⌥ Source on GitHub](https://github.com/niveditmohan/vega)**
+**[⌥ Source on GitHub](https://github.com/niveditmohan/V.E.G.A)**
 
 </td>
 </tr>
