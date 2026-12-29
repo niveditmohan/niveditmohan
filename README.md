@@ -59,7 +59,7 @@ Type, speak or point your camera. All major Indian regional languages, free, no 
 ### 🤖 V.E.G.A.
 **A voice-first AI command center.**
 
-Say "Hey Vega". It answers aloud, then opens live cameras, aircraft maps, earthquakes and pictures in one panel.
+A voice-controlled, personal AI assistant. Talk to it, build 3D models, and research boards hands-free.
 
 ![Canvas](https://img.shields.io/badge/Canvas_2D-e34f26?style=flat-square&logo=html5&logoColor=white)
 ![Speech](https://img.shields.io/badge/Web_Speech_API-38bdf8?style=flat-square)
